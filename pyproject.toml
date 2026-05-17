@@ -13,3 +13,10 @@ dependencies = [
     "numpy>=1.21",
     "scipy>=1.7",
 ]
+
+[project.scripts]
+carrington = "carrington.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["carrington*", "earth_environ*"]
+
