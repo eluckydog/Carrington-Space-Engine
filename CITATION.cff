@@ -1,0 +1,64 @@
+cff-version: 1.2.0
+message: "If you use this software or its findings, please cite the repository and the underlying data sources."
+authors:
+  - family-names: "eluckydog"
+title: "Carrington-Space-Engine: A pluggable space weather engine calibrated by the 1859 storm"
+version: 1.0.0
+date-released: 2026-05-17
+repository-code: "https://github.com/eluckydog/Carrington-Space-Engine"
+license: MIT
+keywords:
+  - space-weather
+  - carrington-event
+  - dst-model
+  - geomagnetic-storm
+  - ring-current
+  - bgs-data
+references:
+  - type: article
+    authors:
+      - family-names: "Beggan"
+        given-names: "C. D."
+    year: 2024
+    title: "Digitised continuous magnetic recordings for the August/September 1859 storms from London, UK"
+    journal: "Space Weather"
+    volume: 22
+    pages: "e2024SW004123"
+    doi: "10.1029/2024SW004123"
+  - type: article
+    authors:
+      - family-names: "Hayakawa"
+        given-names: "H."
+    year: 2019
+    title: "The extreme space weather event of 1859"
+    journal: "Space Weather"
+    volume: 17
+    pages: "1553–1560"
+    doi: "10.1029/2019SW002269"
+  - type: article
+    authors:
+      - family-names: "Siscoe"
+        given-names: "G."
+    year: 2006
+    title: "Dst of the Carrington storm of 1859"
+    journal: "Advances in Space Research"
+    volume: 38
+    pages: "173–179"
+  - type: article
+    authors:
+      - family-names: "Cliver"
+        given-names: "E. W."
+    year: 2013
+    title: "The 1859 space weather event revisited"
+    journal: "Journal of Space Weather and Space Climate"
+    volume: 3
+    pages: "A31"
+  - type: article
+    authors:
+      - family-names: "Viljanen"
+        given-names: "A."
+    year: 2004
+    title: "Relation between Dst and mid-latitude H-component"
+    journal: "Annales Geophysicae"
+    volume: 22
+    pages: "2233–2241"
