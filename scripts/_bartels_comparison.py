@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Bartels(1937) vs 2023 digitization comparison for KEW H"""
 import csv, datetime, statistics, math
-root = r'C:\Users\13918\.qclaw\skills\轨道计算器\data\bgs_1859'
+root = '../data/bgs_1859'  # relative to scripts/
 # Load 2023 digitization (HDZ)
 with open(root + r'\hdz\182995\hdz\KEW_1859.hdz') as f:
     reader = csv.reader(f, delimiter='\t')

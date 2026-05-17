@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """GRW实测反演验证 + KEW/GRW双站联合"""
 import csv, datetime, statistics, sys, math
 sys.path.insert(0, 'modules')
@@ -6,7 +6,7 @@ sys.path.insert(0, '.')
 from geomagnetic_storm.dst_model_v2 import DstEvolutionModelV2 as DstV2
 from earth_environ import DipoleTilt, PressureCorrection
 
-root = r'C:\Users\13918\.qclaw\skills\轨道计算器\data\bgs_1859'
+root = '../data/bgs_1859'  # relative to scripts/
 
 def parse_hdz(fn):
     with open(fn) as f:

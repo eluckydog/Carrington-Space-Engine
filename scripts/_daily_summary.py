@@ -3,7 +3,7 @@
 import csv, datetime, statistics
 from collections import defaultdict
 
-root = r'C:\Users\13918\.qclaw\skills\轨道计算器\data\bgs_1859'
+root = '../data/bgs_1859'  # relative to scripts/
 out = root + r'\parsed'
 
 def parse_hdz(fn):

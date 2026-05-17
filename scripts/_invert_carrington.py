@@ -6,8 +6,8 @@ sys.path.insert(0, '.')
 from geomagnetic_storm.dst_model_v2 import DstEvolutionModelV2 as DstV2
 from earth_environ import DipoleTilt, PressureCorrection
 
-root = r'C:\Users\13918\.qclaw\skills\轨道计算器\data\bgs_1859'
-outfile = r'C:\Users\13918\.qclaw\skills\轨道计算器\scripts\inversion_output.txt'
+root = '../data/bgs_1859'  # relative to scripts/
+outfile = '../inversion_output.txt'  # local output
 outf = open(outfile, 'w', encoding='utf-8')
 
 def log(s):
